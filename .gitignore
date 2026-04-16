@@ -1,0 +1,6 @@
+.env
+venv
+__pycache__/
+*.pyc
+02_basic_rag/chroma_db/*
+.gitkeep
