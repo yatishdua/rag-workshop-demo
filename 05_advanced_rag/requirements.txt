@@ -1,0 +1,8 @@
+streamlit
+openai
+chromadb
+pypdf
+python-dotenv
+rank-bm25
+langchain
+langgraph
